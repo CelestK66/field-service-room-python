@@ -1,0 +1,19 @@
+# field-service-room-python
+
+> A Python field-service session with scoped RTC tokens and work-order photo uploads.
+
+## What this repository proves
+
+User outcome: A typed service workflow for room setup, scoped access, and work-order photos.
+Use case: field-service video sessions
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `FieldServiceSession.start`
+
+Infrai capabilities used: rtc.room.create, rtc.token.issue, storage.object.presign, storage.bucket.create
+Runnable entry points: see README.md
+Verification sources: `tests/test_field_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
